@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Favorite Marvel Characters</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-lightning-charge-fill"></i> Marvel Universe
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <i class="bi bi-house-door"></i> Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="characters.html">
+                            <i class="bi bi-people"></i> Characters Details
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="gallery.html">
+                            <i class="bi bi-images"></i> Gallery
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="map.html">
+                            <i class="bi bi-geo-alt"></i> Map
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">
+                            <i class="bi bi-envelope"></i> Contact
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero-section" style="min-height: 300px;">
+        <div class="container">
+            <h1 class="hero-title">Marvel Gallery</h1>
+            <p class="hero-subtitle">Stunning images from the Marvel Cinematic Universe</p>
+        </div>
+    </section>
+
+    <!-- Carousel Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Featured Movie Scenes</h2>
+            
+            <!-- Main Carousel -->
+            <div id="marvelCarousel" class="carousel slide marvel-carousel" data-bs-ride="carousel" data-bs-interval="4000">
+                <!-- Carousel Indicators -->
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#marvelCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#marvelCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#marvelCarousel" data-bs-slide-to="2"></button>
+                    <button type="button" data-bs-target="#marvelCarousel" data-bs-slide-to="3"></button>
+                    <button type="button" data-bs-target="#marvelCarousel" data-bs-slide-to="4"></button>
+                    <button type="button" data-bs-target="#marvelCarousel" data-bs-slide-to="5"></button>
+                </div>
+
+                <!-- Carousel Items -->
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="https://images.unsplash.com/photo-1635805737707-575885ab0820?w=1920" 
+                             class="d-block w-100" alt="Avengers">
+                        <div class="carousel-caption">
+                            <h5>The Avengers Assemble</h5>
+                            <p>Earth's Mightiest Heroes unite to save the world from threats no single hero could withstand.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://images.unsplash.com/photo-1560343776-97e7d202ff0e?w=1920" 
+                             class="d-block w-100" alt="Thor">
+                        <div class="carousel-caption">
+                            <h5>Thor: God of Thunder</h5>
+                            <p>The Asgardian prince wields Mjolnir to protect the Nine Realms from cosmic threats.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://images.unsplash.com/photo-1604200213928-ba3cf4fc8436?w=1920" 
+                             class="d-block w-100" alt="Spider-Man">
+                        <div class="carousel-caption">
+                            <h5>Spider-Man: No Way Home</h5>
+                            <p>Peter Parker faces his greatest challenge when the multiverse collides.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?w=1920" 
+                             class="d-block w-100" alt="Infinity War">
+                        <div class="carousel-caption">
+                            <h5>Avengers: Infinity War</h5>
+                            <p>The Avengers must stop Thanos from collecting all six Infinity Stones.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://images.unsplash.com/photo-1569003339405-ea396a5a8a90?w=1920" 
+                             class="d-block w-100" alt="Captain America">
+                        <div class="carousel-caption">
+                            <h5>Captain America: The First Avenger</h5>
+                            <p>Steve Rogers transforms from a frail young man into the world's first super-soldier.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1920" 
+                             class="d-block w-100" alt="Endgame">
+                        <div class="carousel-caption">
+                            <h5>Avengers: Endgame</h5>
+                            <p>Whatever it takes. The final battle against Thanos in the epic conclusion to the Infinity Saga.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carousel Controls -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#marvelCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#marvelCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Grid Section -->
+    <section class="section" style="background: rgba(237, 29, 36, 0.05);">
+        <div class="container">
+            <h2 class="section-title">Photo Gallery</h2>
+            
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1635805737707-575885ab0820?w=600" 
+                             class="img-fluid rounded gallery-img" alt="Marvel Scene 1">
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1604200213928-ba3cf4fc8436?w=600" 
+                             class="img-fluid rounded gallery-img" alt="Marvel Scene 2">
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1569003339405-ea396a5a8a90?w=600" 
+                             class="img-fluid rounded gallery-img" alt="Marvel Scene 3">
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1560343776-97e7d202ff0e?w=600" 
+                             class="img-fluid rounded gallery-img" alt="Marvel Scene 4">
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?w=600" 
+                             class="img-fluid rounded gallery-img" alt="Marvel Scene 5">
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=600" 
+                             class="img-fluid rounded gallery-img" alt="Marvel Scene 6">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Movie Phases Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">MCU Phases</h2>
+            
+            <div class="row g-4">
+                <div class="col-md-4 fade-in">
+                    <div class="phase-card text-center p-4" style="background: linear-gradient(145deg, var(--marvel-dark), #222); border-radius: 15px; border: 1px solid rgba(237, 29, 36, 0.3);">
+                        <i class="bi bi-1-circle-fill display-1 text-danger mb-3"></i>
+                        <h4 class="text-light">Phase One</h4>
+                        <p class="text-muted">The beginning of the MCU featuring Iron Man, Thor, Captain America, and The Avengers.</p>
+                        <span class="badge bg-danger">2008 - 2012</span>
+                    </div>
+                </div>
+                <div class="col-md-4 fade-in">
+                    <div class="phase-card text-center p-4" style="background: linear-gradient(145deg, var(--marvel-dark), #222); border-radius: 15px; border: 1px solid rgba(237, 29, 36, 0.3);">
+                        <i class="bi bi-2-circle-fill display-1 text-danger mb-3"></i>
+                        <h4 class="text-light">Phase Two</h4>
+                        <p class="text-muted">Expansion with Guardians of the Galaxy, Ant-Man, and Age of Ultron.</p>
+                        <span class="badge bg-danger">2013 - 2015</span>
+                    </div>
+                </div>
+                <div class="col-md-4 fade-in">
+                    <div class="phase-card text-center p-4" style="background: linear-gradient(145deg, var(--marvel-dark), #222); border-radius: 15px; border: 1px solid rgba(237, 29, 36, 0.3);">
+                        <i class="bi bi-3-circle-fill display-1 text-danger mb-3"></i>
+                        <h4 class="text-light">Phase Three</h4>
+                        <p class="text-muted">The Infinity Saga culminates with Infinity War and Endgame.</p>
+                        <span class="badge bg-danger">2016 - 2019</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h4 class="footer-logo">Marvel Universe</h4>
+                    <p class="text-muted mt-3">Your ultimate guide to the heroes and villains of the Marvel Cinematic Universe.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-light mb-3">Quick Links</h5>
+                    <div class="footer-links d-flex flex-column">
+                        <a href="index.html" class="mb-2">Home</a>
+                        <a href="characters.html" class="mb-2">Characters</a>
+                        <a href="gallery.html" class="mb-2">Gallery</a>
+                        <a href="map.html" class="mb-2">Map</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-light mb-3">Follow Us</h5>
+                    <div class="social-icons">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <div class="text-center">
+                <p class="text-muted mb-0">&copy; 2026 Favorite Marvel Characters. All rights reserved.</p>
+                <small class="text-muted">This is a fan-made website. Marvel and all related characters are trademarks of Marvel Entertainment, LLC.</small>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Scroll Animation Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const fadeElements = document.querySelectorAll('.fade-in');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            fadeElements.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>

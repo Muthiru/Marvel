@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Map - Favorite Marvel Characters</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-lightning-charge-fill"></i> Marvel Universe
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <i class="bi bi-house-door"></i> Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="characters.html">
+                            <i class="bi bi-people"></i> Characters Details
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">
+                            <i class="bi bi-images"></i> Gallery
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="map.html">
+                            <i class="bi bi-geo-alt"></i> Map
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">
+                            <i class="bi bi-envelope"></i> Contact
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero-section" style="min-height: 300px;">
+        <div class="container">
+            <h1 class="hero-title">Marvel Locations</h1>
+            <p class="hero-subtitle">Explore iconic locations from the Marvel Cinematic Universe</p>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">MCU Filming Locations</h2>
+            
+            <div class="row">
+                <div class="col-lg-8 mb-4">
+                    <!-- Google Maps Embed - New York (Avengers Tower location) -->
+                    <div class="map-container fade-in">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.1838436688366!2d-73.9756!3d40.7580!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c258ff4b7e8b7b%3A0x9f8b0f8e8d8e8e8e!2sMidtown%20Manhattan%2C%20New%20York%2C%20NY!5e0!3m2!1sen!2sus!4v1699999999999!5m2!1sen!2sus"
+                            width="100%" 
+                            height="500" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <div class="location-info fade-in">
+                        <h4 class="text-danger mb-4">
+                            <i class="bi bi-pin-map-fill"></i> Featured Locations
+                        </h4>
+                        
+                        <div class="location-item">
+                            <div class="location-icon">
+                                <i class="bi bi-building"></i>
+                            </div>
+                            <div>
+                                <h6 class="text-light mb-1">Avengers Tower</h6>
+                                <small class="text-muted">New York City, NY</small>
+                            </div>
+                        </div>
+                        
+                        <div class="location-item">
+                            <div class="location-icon">
+                                <i class="bi bi-shield-check"></i>
+                            </div>
+                            <div>
+                                <h6 class="text-light mb-1">S.H.I.E.L.D. Headquarters</h6>
+                                <small class="text-muted">Washington D.C.</small>
+                            </div>
+                        </div>
+                        
+                        <div class="location-item">
+                            <div class="location-icon">
+                                <i class="bi bi-house-door"></i>
+                            </div>
+                            <div>
+                                <h6 class="text-light mb-1">Stark Mansion</h6>
+                                <small class="text-muted">Malibu, California</small>
+                            </div>
+                        </div>
+                        
+                        <div class="location-item">
+                            <div class="location-icon">
+                                <i class="bi bi-magic"></i>
+                            </div>
+                            <div>
+                                <h6 class="text-light mb-1">Sanctum Sanctorum</h6>
+                                <small class="text-muted">Greenwich Village, NY</small>
+                            </div>
+                        </div>
+                        
+                        <div class="location-item">
+                            <div class="location-icon">
+                                <i class="bi bi-globe"></i>
+                            </div>
+                            <div>
+                                <h6 class="text-light mb-1">Wakanda</h6>
+                                <small class="text-muted">East Africa (Fictional)</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Cards Section -->
+    <section class="section" style="background: rgba(237, 29, 36, 0.05);">
+        <div class="container">
+            <h2 class="section-title">Iconic MCU Locations</h2>
+            
+            <div class="row g-4">
+                <!-- Avengers Compound -->
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="card character-card h-100">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=600" 
+                                 class="card-img-top" alt="Avengers Compound">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Avengers Compound</h5>
+                            <h6 class="card-subtitle">Upstate New York</h6>
+                            <p class="card-text">
+                                The headquarters of the Avengers after the events of Age of Ultron. This 
+                                facility served as a training ground and command center until its destruction 
+                                during the battle against Thanos in Endgame.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Wakanda -->
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="card character-card h-100">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=600" 
+                                 class="card-img-top" alt="Wakanda">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Wakanda</h5>
+                            <h6 class="card-subtitle">East Africa</h6>
+                            <p class="card-text">
+                                A technologically advanced African nation hidden from the world. Rich in 
+                                vibranium, Wakanda is protected by the Black Panther and the Dora Milaje. 
+                                Home to some of the most advanced technology on Earth.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Asgard -->
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="card character-card h-100">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?w=600" 
+                                 class="card-img-top" alt="Asgard">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Asgard</h5>
+                            <h6 class="card-subtitle">Realm of the Gods</h6>
+                            <p class="card-text">
+                                The majestic realm of the Norse gods and home to Thor and Odin. Connected 
+                                to the Nine Realms via the Bifrost Bridge. Though destroyed by Surtur, 
+                                its people survived and rebuilt New Asgard on Earth.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sanctum Sanctorum -->
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="card character-card h-100">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1555992336-03a23c7b20ee?w=600" 
+                                 class="card-img-top" alt="Sanctum Sanctorum">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Sanctum Sanctorum</h5>
+                            <h6 class="card-subtitle">177A Bleecker Street, NY</h6>
+                            <p class="card-text">
+                                The New York base of the Masters of the Mystic Arts and home to Doctor Strange. 
+                                This ancient building houses powerful magical artifacts, including the Eye of 
+                                Agamotto and countless mystical relics.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Stark Tower -->
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="card character-card h-100">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1490644658840-3f2e3f8c5625?w=600" 
+                                 class="card-img-top" alt="Stark Tower">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Stark Tower</h5>
+                            <h6 class="card-subtitle">Manhattan, New York</h6>
+                            <p class="card-text">
+                                Originally Stark Tower, it became Avengers Tower after the Battle of New York. 
+                                Powered by an arc reactor, this skyscraper served as Tony Stark's base of 
+                                operations and a symbol of heroism in the city.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Knowhere -->
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="card character-card h-100">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=600" 
+                                 class="card-img-top" alt="Knowhere">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Knowhere</h5>
+                            <h6 class="card-subtitle">Edge of the Universe</h6>
+                            <p class="card-text">
+                                A remote criminal outpost in space, located in the severed head of a Celestial. 
+                                The Guardians of the Galaxy frequently visited this lawless mining colony, which 
+                                later became their new headquarters.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h4 class="footer-logo">Marvel Universe</h4>
+                    <p class="text-muted mt-3">Your ultimate guide to the heroes and villains of the Marvel Cinematic Universe.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-light mb-3">Quick Links</h5>
+                    <div class="footer-links d-flex flex-column">
+                        <a href="index.html" class="mb-2">Home</a>
+                        <a href="characters.html" class="mb-2">Characters</a>
+                        <a href="gallery.html" class="mb-2">Gallery</a>
+                        <a href="map.html" class="mb-2">Map</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-light mb-3">Follow Us</h5>
+                    <div class="social-icons">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <div class="text-center">
+                <p class="text-muted mb-0">&copy; 2026 Favorite Marvel Characters. All rights reserved.</p>
+                <small class="text-muted">This is a fan-made website. Marvel and all related characters are trademarks of Marvel Entertainment, LLC.</small>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Scroll Animation Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const fadeElements = document.querySelectorAll('.fade-in');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            fadeElements.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>

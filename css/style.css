@@ -1,0 +1,660 @@
+/* Marvel Theme Custom Styles */
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@300;400;500;700&display=swap');
+
+/* CSS Variables for Marvel Theme */
+:root {
+    --marvel-red: #ED1D24;
+    --marvel-dark-red: #B91C1C;
+    --marvel-black: #151515;
+    --marvel-dark: #1a1a1a;
+    --marvel-gold: #FFD700;
+    --marvel-silver: #C0C0C0;
+    --marvel-blue: #1E40AF;
+    --text-light: #f0f0f0;
+    --text-muted: #a0a0a0;
+}
+
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--marvel-black);
+    color: var(--text-light);
+    min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Bebas Neue', cursive;
+    letter-spacing: 2px;
+}
+
+/* Navbar Styles */
+.navbar {
+    background: linear-gradient(135deg, var(--marvel-black) 0%, var(--marvel-dark) 100%);
+    padding: 15px 0;
+    box-shadow: 0 4px 20px rgba(237, 29, 36, 0.3);
+    border-bottom: 3px solid var(--marvel-red);
+}
+
+.navbar-brand {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 1.8rem;
+    color: var(--marvel-red) !important;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    transition: all 0.3s ease;
+}
+
+.navbar-brand:hover {
+    transform: scale(1.05);
+    text-shadow: 0 0 20px rgba(237, 29, 36, 0.8);
+}
+
+.nav-link {
+    color: var(--text-light) !important;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 10px 20px !important;
+    margin: 0 5px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: var(--marvel-red);
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 80%;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--marvel-red) !important;
+    background: rgba(237, 29, 36, 0.1);
+}
+
+.navbar-toggler {
+    border-color: var(--marvel-red);
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(237, 29, 36, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)),
+                url('https://images.unsplash.com/photo-1635805737707-575885ab0820?w=1920') center/cover;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, rgba(237, 29, 36, 0.2), transparent);
+    animation: pulse 3s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 0.5; }
+    50% { opacity: 0.8; }
+}
+
+.hero-title {
+    font-size: 4rem;
+    color: var(--marvel-red);
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.8);
+    animation: fadeInUp 1s ease;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-subtitle {
+    font-size: 1.5rem;
+    color: var(--text-light);
+    margin-top: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Section Styles */
+.section {
+    padding: 80px 0;
+}
+
+.section-title {
+    font-size: 3rem;
+    color: var(--marvel-red);
+    text-align: center;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 100px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--marvel-red), var(--marvel-gold));
+    margin: 15px auto 0;
+    border-radius: 2px;
+}
+
+/* Table Styles */
+.table-container {
+    background: linear-gradient(145deg, var(--marvel-dark), #222);
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(237, 29, 36, 0.3);
+    overflow-x: auto;
+}
+
+.marvel-table {
+    color: var(--text-light);
+    margin-bottom: 0;
+}
+
+.marvel-table thead {
+    background: linear-gradient(90deg, var(--marvel-red), var(--marvel-dark-red));
+}
+
+.marvel-table thead th {
+    border: none;
+    padding: 20px 15px;
+    font-family: 'Bebas Neue', cursive;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.marvel-table tbody tr {
+    transition: all 0.3s ease;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.marvel-table tbody tr:hover {
+    background: rgba(237, 29, 36, 0.15);
+    transform: scale(1.01);
+}
+
+.marvel-table tbody td {
+    padding: 18px 15px;
+    vertical-align: middle;
+    border: none;
+}
+
+.status-badge {
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+}
+
+.status-alive {
+    background: linear-gradient(135deg, #047857, #065F46);
+    color: white;
+}
+
+.status-dead {
+    background: linear-gradient(135deg, #6B7280, #4B5563);
+    color: white;
+}
+
+.type-badge {
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+}
+
+.type-hero {
+    background: linear-gradient(135deg, var(--marvel-blue), #1D4ED8);
+    color: white;
+}
+
+.type-villain {
+    background: linear-gradient(135deg, #7C3AED, #5B21B6);
+    color: white;
+}
+
+/* Card Styles */
+.character-card {
+    background: linear-gradient(145deg, var(--marvel-dark), #222);
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    height: 100%;
+}
+
+.character-card:hover {
+    transform: translateY(-15px) scale(1.02);
+    box-shadow: 0 20px 50px rgba(237, 29, 36, 0.4);
+}
+
+.character-card .card-img-top {
+    height: 300px;
+    object-fit: cover;
+    transition: all 0.4s ease;
+}
+
+.character-card:hover .card-img-top {
+    transform: scale(1.1);
+}
+
+.card-img-wrapper {
+    overflow: hidden;
+    position: relative;
+}
+
+.card-img-wrapper::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 100px;
+    background: linear-gradient(transparent, var(--marvel-dark));
+}
+
+.character-card .card-body {
+    padding: 25px;
+    position: relative;
+}
+
+.character-card .card-title {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 1.8rem;
+    color: var(--marvel-red);
+    margin-bottom: 5px;
+}
+
+.character-card .card-subtitle {
+    color: var(--marvel-gold);
+    font-size: 1rem;
+    margin-bottom: 15px;
+}
+
+.character-card .card-text {
+    color: var(--text-muted);
+    line-height: 1.7;
+}
+
+.power-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.power-tag {
+    background: rgba(237, 29, 36, 0.2);
+    color: var(--marvel-red);
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    border: 1px solid var(--marvel-red);
+}
+
+/* Carousel Styles */
+.marvel-carousel {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+}
+
+.marvel-carousel .carousel-item img {
+    height: 600px;
+    object-fit: cover;
+    filter: brightness(0.8);
+}
+
+.marvel-carousel .carousel-caption {
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.9));
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 40px;
+}
+
+.marvel-carousel .carousel-caption h5 {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 2.5rem;
+    color: var(--marvel-red);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 60px;
+    height: 60px;
+    background: var(--marvel-red);
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.9;
+    margin: 0 20px;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+    background: var(--marvel-dark-red);
+    opacity: 1;
+}
+
+.carousel-indicators button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--marvel-red);
+    margin: 0 5px;
+}
+
+/* Map Section */
+.map-container {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+    border: 3px solid var(--marvel-red);
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 500px;
+    border: none;
+}
+
+.location-info {
+    background: linear-gradient(145deg, var(--marvel-dark), #222);
+    border-radius: 15px;
+    padding: 25px;
+    margin-top: 30px;
+    border: 1px solid rgba(237, 29, 36, 0.3);
+}
+
+.location-item {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.location-item:hover {
+    background: rgba(237, 29, 36, 0.2);
+    transform: translateX(10px);
+}
+
+.location-icon {
+    width: 50px;
+    height: 50px;
+    background: var(--marvel-red);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 20px;
+    font-size: 1.5rem;
+}
+
+/* Contact Section */
+.contact-form {
+    background: linear-gradient(145deg, var(--marvel-dark), #222);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+    border: 1px solid rgba(237, 29, 36, 0.3);
+}
+
+.form-control {
+    background: rgba(255, 255, 255, 0.05);
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    color: var(--text-light);
+    padding: 15px 20px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: var(--marvel-red);
+    box-shadow: 0 0 20px rgba(237, 29, 36, 0.3);
+    color: var(--text-light);
+}
+
+.form-control::placeholder {
+    color: var(--text-muted);
+}
+
+.form-label {
+    color: var(--text-light);
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.btn-marvel {
+    background: linear-gradient(135deg, var(--marvel-red), var(--marvel-dark-red));
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-family: 'Bebas Neue', cursive;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+}
+
+.btn-marvel:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(237, 29, 36, 0.5);
+    color: white;
+}
+
+.contact-info-card {
+    background: linear-gradient(145deg, var(--marvel-dark), #222);
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    transition: all 0.3s ease;
+    height: 100%;
+    border: 1px solid rgba(237, 29, 36, 0.3);
+}
+
+.contact-info-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--marvel-red);
+}
+
+.contact-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, var(--marvel-red), var(--marvel-dark-red));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 2rem;
+}
+
+/* Footer */
+.footer {
+    background: linear-gradient(135deg, var(--marvel-black) 0%, var(--marvel-dark) 100%);
+    padding: 40px 0 20px;
+    border-top: 3px solid var(--marvel-red);
+    margin-top: 80px;
+}
+
+.footer-logo {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 2rem;
+    color: var(--marvel-red);
+    letter-spacing: 3px;
+}
+
+.footer-links a {
+    color: var(--text-muted);
+    text-decoration: none;
+    transition: color 0.3s ease;
+    margin: 0 15px;
+}
+
+.footer-links a:hover {
+    color: var(--marvel-red);
+}
+
+.social-icons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    margin: 0 8px;
+    color: var(--text-light);
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.social-icons a:hover {
+    background: var(--marvel-red);
+    transform: translateY(-5px);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .marvel-carousel .carousel-item img {
+        height: 400px;
+    }
+    
+    .marvel-carousel .carousel-caption h5 {
+        font-size: 1.5rem;
+    }
+    
+    .character-card .card-img-top {
+        height: 200px;
+    }
+    
+    .contact-form {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .marvel-carousel .carousel-item img {
+        height: 300px;
+    }
+    
+    .carousel-control-prev,
+    .carousel-control-next {
+        display: none;
+    }
+}
+
+/* Scroll Animation Classes */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--marvel-black);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--marvel-red);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--marvel-dark-red);
+}
+
+/* Gallery Image Hover Effect */
+.gallery-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.gallery-img:hover {
+    transform: scale(1.05);
+}
